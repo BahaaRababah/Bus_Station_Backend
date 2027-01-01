@@ -31,7 +31,7 @@ The project includes the following tables:
 The following diagram illustrates the database structure,
 including tables, primary keys, foreign keys, and relationships.
 
-![Bus Station ERD](Bus_Station_ERD.png)
+![Bus Station ERD](mermaid-diagram.png)
 
 ## Project Structure
 
