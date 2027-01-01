@@ -26,6 +26,13 @@ The project includes the following tables:
 - Trips
 - Bookings
 
+## Database ERD
+
+The following diagram illustrates the database structure,
+including tables, primary keys, foreign keys, and relationships.
+
+![Bus Station ERD](Bus_Station_ERD.png)
+
 ## Project Structure
 
 ```text
